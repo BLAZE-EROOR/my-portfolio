@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="100%" stop-color="#0a0f1a"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c481ff"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="tinyGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)" rx="14"/>
+
+  <!-- Glow blobs -->
+  <ellipse cx="600" cy="120" rx="200" ry="130" fill="#7c3aed" opacity="0.1" filter="url(#blur1)"/>
+  <ellipse cx="180" cy="380" rx="160" ry="100" fill="#c481ff" opacity="0.07" filter="url(#blur1)"/>
+
+  <!-- Dot grid -->
+  <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="14" cy="14" r="0.8" fill="#ffffff" opacity="0.1"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#dots)" rx="14"/>
+
+  <!-- Main glass card -->
+  <rect x="60" y="55" width="680" height="360" rx="20" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <rect x="60" y="55" width="680" height="1" fill="url(#purpleGrad)" opacity="0.4"/>
+
+  <!-- Header -->
+  <text x="400" y="100" font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" fill="white" text-anchor="middle" letter-spacing="3" filter="url(#tinyGlow)">SKILL SWAP</text>
+  <text x="400" y="122" font-family="Arial, sans-serif" font-size="11" fill="#c481ff" text-anchor="middle" letter-spacing="4" opacity="0.7">TEACH · CONNECT · GROW</text>
+
+  <!-- Divider -->
+  <line x1="120" y1="138" x2="680" y2="138" stroke="#ffffff" stroke-opacity="0.06"/>
+
+  <!-- User card LEFT -->
+  <rect x="90" y="158" width="200" height="200" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#c481ff" stroke-opacity="0.2" stroke-width="1"/>
+  <!-- Avatar circle -->
+  <circle cx="190" cy="210" r="32" fill="#c481ff" fill-opacity="0.15" stroke="#c481ff" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="190" cy="200" r="13" fill="#c481ff" opacity="0.6"/>
+  <path d="M165,235 Q190,220 215,235" fill="#c481ff" opacity="0.5"/>
+  <text x="190" y="262" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="white" text-anchor="middle">Rahul K.</text>
+  <!-- Skill tags -->
+  <rect x="108" y="275" width="70" height="20" rx="10" fill="#c481ff" fill-opacity="0.15" stroke="#c481ff" stroke-opacity="0.3"/>
+  <text x="143" y="289" font-family="Arial, sans-serif" font-size="10" fill="#c481ff" text-anchor="middle">UI Design</text>
+  <rect x="186" y="275" width="86" height="20" rx="10" fill="#c481ff" fill-opacity="0.15" stroke="#c481ff" stroke-opacity="0.3"/>
+  <text x="229" y="289" font-family="Arial, sans-serif" font-size="10" fill="#c481ff" text-anchor="middle">Figma Pro</text>
+  <text x="190" y="335" font-family="Arial, sans-serif" font-size="10" fill="white" fill-opacity="0.35" text-anchor="middle">Wants to learn:</text>
+  <text x="190" y="350" font-family="Arial, sans-serif" font-size="11" fill="#a78bfa" text-anchor="middle" font-weight="600">React · Node.js</text>
+
+  <!-- Swap arrows in middle -->
+  <g filter="url(#tinyGlow)">
+    <line x1="300" y1="245" x2="500" y2="245" stroke="#c481ff" stroke-width="1.5" stroke-dasharray="5,5" opacity="0.5"/>
+    <!-- Right arrow -->
+    <polygon points="496,239 510,245 496,251" fill="#c481ff" opacity="0.9"/>
+    <!-- Left arrow -->
+    <polygon points="304,269 290,263 304,257" fill="#a78bfa" opacity="0.7"/>
+    <line x1="300" y1="263" x2="500" y2="263" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5,5" opacity="0.4"/>
+    <!-- Swap icon -->
+    <rect x="370" y="228" width="60" height="52" rx="12" fill="#c481ff" fill-opacity="0.1" stroke="#c481ff" stroke-opacity="0.25" stroke-width="1"/>
+    <text x="400" y="249" font-family="sans-serif" font-size="10" fill="#c481ff" text-anchor="middle" opacity="0.7">SWAP</text>
+    <text x="400" y="268" font-family="sans-serif" font-size="18" fill="#c481ff" text-anchor="middle">⇄</text>
+  </g>
+
+  <!-- User card RIGHT -->
+  <rect x="510" y="158" width="200" height="200" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#a78bfa" stroke-opacity="0.2" stroke-width="1"/>
+  <circle cx="610" cy="210" r="32" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="610" cy="200" r="13" fill="#a78bfa" opacity="0.5"/>
+  <path d="M585,235 Q610,220 635,235" fill="#a78bfa" opacity="0.45"/>
+  <text x="610" y="262" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="white" text-anchor="middle">Priya S.</text>
+  <rect x="528" y="275" width="72" height="20" rx="10" fill="#a78bfa" fill-opacity="0.15" stroke="#a78bfa" stroke-opacity="0.3"/>
+  <text x="564" y="289" font-family="Arial, sans-serif" font-size="10" fill="#a78bfa" text-anchor="middle">React Dev</text>
+  <rect x="607" y="275" width="85" height="20" rx="10" fill="#a78bfa" fill-opacity="0.15" stroke="#a78bfa" stroke-opacity="0.3"/>
+  <text x="649" y="289" font-family="Arial, sans-serif" font-size="10" fill="#a78bfa" text-anchor="middle">Node Expert</text>
+  <text x="610" y="335" font-family="Arial, sans-serif" font-size="10" fill="white" fill-opacity="0.35" text-anchor="middle">Wants to learn:</text>
+  <text x="610" y="350" font-family="Arial, sans-serif" font-size="11" fill="#c481ff" text-anchor="middle" font-weight="600">UI Design · Figma</text>
+
+  <!-- Bottom tag -->
+  <text x="400" y="452" font-family="'Arial Black', sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.2" text-anchor="middle" letter-spacing="4">COMMUNITY · PEER LEARNING · OPEN SOURCE</text>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="100%" stop-color="#0c0a18"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c481ff"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c481ff"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="greenBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#16a34a" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="blur1"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="tinyGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGrad)" rx="14"/>
+
+  <!-- Glow blobs -->
+  <ellipse cx="400" cy="200" rx="250" ry="150" fill="#7c3aed" opacity="0.09" filter="url(#blur1)"/>
+  <ellipse cx="650" cy="400" rx="150" ry="100" fill="#c481ff" opacity="0.06" filter="url(#blur1)"/>
+
+  <!-- Dot grid -->
+  <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="14" cy="14" r="0.8" fill="#ffffff" opacity="0.1"/>
+  </pattern>
+  <rect width="800" height="500" fill="url(#dots)" rx="14"/>
+
+  <!-- Main glass card -->
+  <rect x="60" y="50" width="680" height="375" rx="20" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+  <rect x="60" y="50" width="680" height="1" fill="url(#purpleGrad)" opacity="0.45"/>
+
+  <!-- Header row -->
+  <text x="100" y="92" font-family="'Arial Black', sans-serif" font-size="16" font-weight="900" fill="white" letter-spacing="2">MONEY MANAGER</text>
+  <rect x="580" y="70" width="130" height="34" rx="17" fill="#c481ff" fill-opacity="0.12" stroke="#c481ff" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="645" y="92" font-family="Arial, sans-serif" font-size="12" fill="#c481ff" text-anchor="middle">Feb 2026 ▾</text>
+
+  <!-- Stat cards row -->
+  <!-- Income -->
+  <rect x="90" y="118" width="180" height="80" rx="12" fill="#4ade80" fill-opacity="0.06" stroke="#4ade80" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="115" y="143" font-family="Arial, sans-serif" font-size="10" fill="#4ade80" opacity="0.7" letter-spacing="2">INCOME</text>
+  <text x="115" y="170" font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" fill="#4ade80">₹45,200</text>
+  <text x="115" y="188" font-family="Arial, sans-serif" font-size="10" fill="#4ade80" opacity="0.5">↑ 8.2% vs last month</text>
+
+  <!-- Expenses -->
+  <rect x="290" y="118" width="180" height="80" rx="12" fill="#f87171" fill-opacity="0.06" stroke="#f87171" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="315" y="143" font-family="Arial, sans-serif" font-size="10" fill="#f87171" opacity="0.7" letter-spacing="2">EXPENSES</text>
+  <text x="315" y="170" font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" fill="#f87171">₹18,750</text>
+  <text x="315" y="188" font-family="Arial, sans-serif" font-size="10" fill="#f87171" opacity="0.5">↓ 3.1% vs last month</text>
+
+  <!-- Savings -->
+  <rect x="490" y="118" width="250" height="80" rx="12" fill="#c481ff" fill-opacity="0.06" stroke="#c481ff" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="515" y="143" font-family="Arial, sans-serif" font-size="10" fill="#c481ff" opacity="0.7" letter-spacing="2">SAVINGS</text>
+  <text x="515" y="170" font-family="'Arial Black', sans-serif" font-size="22" font-weight="900" fill="#c481ff" filter="url(#tinyGlow)">₹26,450</text>
+  <text x="515" y="188" font-family="Arial, sans-serif" font-size="10" fill="#c481ff" opacity="0.5">58.5% savings rate 🎯</text>
+
+  <!-- Chart area -->
+  <rect x="90" y="218" width="620" height="170" rx="12" fill="#ffffff" fill-opacity="0.02" stroke="#ffffff" stroke-opacity="0.04"/>
+
+  <!-- Chart bars - income (purple) and expense (red) per month -->
+  <!-- Jan -->
+  <rect x="130" y="298" width="22" height="72" rx="3" fill="url(#barGrad)" opacity="0.9"/>
+  <rect x="155" y="328" width="22" height="42" rx="3" fill="#f87171" fill-opacity="0.5"/>
+  <!-- Feb -->
+  <rect x="215" y="278" width="22" height="92" rx="3" fill="url(#barGrad)" opacity="0.9"/>
+  <rect x="240" y="318" width="22" height="52" rx="3" fill="#f87171" fill-opacity="0.5"/>
+  <!-- Mar -->
+  <rect x="300" y="258" width="22" height="112" rx="3" fill="url(#barGrad)"/>
+  <rect x="325" y="308" width="22" height="62" rx="3" fill="#f87171" fill-opacity="0.5"/>
+  <!-- Apr -->
+  <rect x="385" y="268" width="22" height="102" rx="3" fill="url(#barGrad)" opacity="0.85"/>
+  <rect x="410" y="298" width="22" height="72" rx="3" fill="#f87171" fill-opacity="0.45"/>
+  <!-- May -->
+  <rect x="470" y="243" width="22" height="127" rx="3" fill="url(#barGrad)" filter="url(#tinyGlow)"/>
+  <rect x="495" y="303" width="22" height="67" rx="3" fill="#f87171" fill-opacity="0.4"/>
+  <!-- Jun -->
+  <rect x="555" y="263" width="22" height="107" rx="3" fill="url(#barGrad)" opacity="0.8"/>
+  <rect x="580" y="313" width="22" height="57" rx="3" fill="#f87171" fill-opacity="0.4"/>
+  <!-- Jul -->
+  <rect x="640" y="253" width="22" height="117" rx="3" fill="url(#barGrad)" opacity="0.75"/>
+  <rect x="665" y="308" width="22" height="62" rx="3" fill="#f87171" fill-opacity="0.35"/>
+
+  <!-- Month labels -->
+  <g font-family="Arial, sans-serif" font-size="9" fill="white" fill-opacity="0.3" text-anchor="middle">
+    <text x="152" y="385">JAN</text>
+    <text x="237" y="385">FEB</text>
+    <text x="322" y="385">MAR</text>
+    <text x="407" y="385">APR</text>
+    <text x="492" y="385">MAY</text>
+    <text x="577" y="385">JUN</text>
+    <text x="662" y="385">JUL</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="90" y="228" width="10" height="10" rx="2" fill="#c481ff"/>
+  <text x="106" y="238" font-family="Arial" font-size="10" fill="white" fill-opacity="0.4">Income</text>
+  <rect x="155" y="228" width="10" height="10" rx="2" fill="#f87171" fill-opacity="0.8"/>
+  <text x="171" y="238" font-family="Arial" font-size="10" fill="white" fill-opacity="0.4">Expense</text>
+
+  <!-- Bottom tag -->
+  <text x="400" y="455" font-family="'Arial Black', sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.2" text-anchor="middle" letter-spacing="4">FINANCE · TRACKER · HTML · CSS · JAVASCRIPT</text>
+</svg>
