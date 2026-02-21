@@ -74,12 +74,23 @@ const SocialIcons = () => {
           </a>
         </span>
       </div>
-      <a className="resume-button" href="#">
-        <HoverLinks text="RESUME" />
-        <span>
-          <TbNotes />
-        </span>
-      </a>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "4px" }}>
+        <a className="resume-button" href="#">
+          <HoverLinks text="RESUME" />
+          <span>
+            <TbNotes />
+          </span>
+        </a>
+        <p style={{
+          fontSize: "9px",
+          color: "#c481ff",
+          opacity: 0.6,
+          letterSpacing: "2px",
+          margin: 0,
+          textTransform: "uppercase",
+          fontFamily: "sans-serif",
+        }}>coming soon</p>
+      </div>
     </div>
   );
 };
