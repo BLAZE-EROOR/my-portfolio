@@ -74,8 +74,16 @@ const SocialIcons = () => {
           </a>
         </span>
       </div>
-      <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "4px" }}>
-        <a className="resume-button" href="#">
+      <div style={{
+        position: "absolute",
+        bottom: "20px",
+        right: "0",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "flex-end",
+        gap: "2px",
+      }}>
+        <a className="resume-button" href="#" style={{ position: "relative", bottom: "auto", right: "auto" }}>
           <HoverLinks text="RESUME" />
           <span>
             <TbNotes />
@@ -84,8 +92,8 @@ const SocialIcons = () => {
         <p style={{
           fontSize: "9px",
           color: "#c481ff",
-          opacity: 0.6,
-          letterSpacing: "2px",
+          opacity: 0.55,
+          letterSpacing: "2.5px",
           margin: 0,
           textTransform: "uppercase",
           fontFamily: "sans-serif",
